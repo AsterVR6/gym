@@ -1,0 +1,18 @@
+.home {
+    width: 100%;
+    height: 100vh;
+}
+
+.home h2 {
+    background-color: rgb(73, 45, 114);
+    width: 100%;
+    height: 50px;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+}
+
+.gymbackground {
+    width: 100%;
+    height: 100%;
+}

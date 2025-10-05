@@ -1,0 +1,73 @@
+.dashboardHeading {
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(151, 147, 147);
+    width: 95%;
+    padding: 4px 30px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.dashdata p {
+    color: black;
+}
+
+.dashboard {
+    width: 100%;
+}
+
+.dashbordimg1 img {
+    width: 45px;
+    cursor: pointer;
+}
+
+.dashdata img:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+
+
+.dashdata {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+    align-items: center;
+    width: 300px;
+    height: 180px;
+    background-color: rgb(151, 148, 148);
+    margin-top: 50px;
+    cursor: pointer;
+    margin-left: 15px;
+    box-shadow: 0px 0px 10px 2px rgb(143, 129, 129);
+
+}
+
+
+.hrtag {
+    width: 200px;
+    height: 10px;
+    margin-bottom: 20px;
+    background: linear-gradient(260deg, rgb(89, 149, 208), rgb(25, 77, 93));
+    border-radius: 5px;
+}
+
+.dashdata img {
+    width: 40px;
+}
+
+.dashboardlayout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.dashheading {
+    width: 250px;
+    position: absolute;
+    background-color: rgb(50, 50, 50);
+    color: white;
+    margin-left: 60px;
+    border-radius: 10px;
+}
