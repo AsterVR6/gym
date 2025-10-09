@@ -1,0 +1,65 @@
+.memberup {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: white;
+    gap: 20px;
+    padding: 0px 20px;
+
+}
+
+
+
+.membershipmain {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.memberss {
+    width: 600px;
+    background-color: white;
+}
+
+.card {
+    width: 170px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+hr {
+    margin-left: 50px;
+    width: 500px;
+    margin-top: 20px;
+}
+
+.memberdown {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.memberdown input {
+    border-radius: 10px;
+    padding: 5px 10px;
+    color: black;
+}
+
+.memberdown button {
+    color: black;
+    padding: 8px 20px;
+    background: linear-gradient(260deg, rgb(136, 211, 234), rgb(83, 64, 247));
+    font-size: 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    border: none;
+}
+
+.buttons button:hover {
+    background: linear-gradient(260deg, rgb(97, 154, 171), rgb(64, 50, 193));
+}

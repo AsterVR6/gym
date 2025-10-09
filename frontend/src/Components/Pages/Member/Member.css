@@ -1,0 +1,99 @@
+.members {
+    width: 70vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(45, 44, 44);
+    padding: 8px 30px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.membersmain {
+    height: 100vh;
+}
+
+.memberbutton button {
+    font-size: 15px;
+    border-radius: 30px;
+    border: 1px solid white;
+    background: none;
+    color: rgb(255, 254, 254);
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.backbutton p {
+    font-size: 15px;
+    color: rgb(255, 254, 254);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.backbutton img {
+    width: 25px;
+}
+
+.memberinput img {
+    width: 30px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.memberinput {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.memberinput input {
+    width: 300px;
+    border-radius: 20px;
+    height: 35px;
+    color: black;
+    padding-left: 10px;
+}
+
+.backbutton {
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.noofmembers img {
+    width: 30px;
+    cursor: pointer;
+}
+
+.totalmembers {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    margin-top: 10px;
+}
+
+.noofmembers {
+    display: flex;
+    gap: 10px;
+
+}
+
+.active {
+    background-color: rgb(184, 183, 183);
+}
+
+.noofmembers button {
+    padding: 0px 10px;
+    color: black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.maincard {
+    width: 100%;
+    height: 70%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 20px;
+    margin-left: 15px;
+}

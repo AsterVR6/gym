@@ -1,0 +1,74 @@
+.headigs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -10px;
+}
+
+.headigs img {
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+
+}
+
+.headigs h2 {
+    color: black;
+}
+
+.addmembermain {
+    position: absolute;
+    width: 550px;
+    margin-top: -650px;
+    margin-left: 40px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.addmembers {
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.addmembers input {
+    border-radius: 10px;
+    width: 200px;
+    padding: 5px;
+    margin-left: 20px;
+    color: black;
+}
+
+.addmembers select {
+    color: black;
+    border-radius: 5px;
+}
+
+.addmembers option {
+    color: black;
+}
+
+.imgbutton img {
+    width: 100px;
+}
+
+.imgbutton {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+}
+
+.imgbutton button {
+    padding: 10px;
+    border: none;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 15px;
+    background: linear-gradient(260deg, rgb(136, 211, 234), rgb(83, 64, 247));
+    color: black;
+}

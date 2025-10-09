@@ -28,7 +28,7 @@ const Sidebar = () => {
     }, [])
 
     const handleLogOut = async () => {
-        localStorage.clear();
+        sessionStorage.clear();
         navigate("/")
     }
 

@@ -7,7 +7,6 @@ import Sidebar from './Components/Sidebar/Sidebar'
 import Member from './Components/Pages/Member/Member'
 import GeneralUser from './Components/GeneralUser/GeneralUser'
 import MemberDetails from './Components/Pages/MemberDetails/MemberDetails'
-import 'react-toastify/dist/ReactToastify.css'
 
 
 const App = () => {
@@ -15,17 +14,16 @@ const App = () => {
   const [isLogin, setIsLogin] = useState(false);
 
   useEffect(() => {
-    let isLogin = localStorage.getItem("isLogin")
+    let isLogin = sessionStorage.getItem("isLogin")
     if (isLogin) {
       setIsLogin(true)
-      navigate("/dashboard")
-
+      // navigate("/dashboard")
     }
     else {
       setIsLogin(false)
       navigate("/")
     }
-  }, [localStorage.getItem("isLogin")])
+  }, [sessionStorage.getItem("isLogin")])
   return (
     <>
       <div className="app">
@@ -35,9 +33,8 @@ const App = () => {
           <Route path='/dashboard' element={<Dashboard />} />
           <Route path='/member' element={<Member />} />
           <Route path='/specific/:page' element={<GeneralUser />} />
-          <Route path='/members/:id' element={<MemberDetails />} />
+          <Route path='/member/:paidge' element={<MemberDetails />} />
         </Routes>
-
 
       </div>
     </>

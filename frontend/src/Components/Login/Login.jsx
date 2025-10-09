@@ -3,9 +3,7 @@ import "./Login.css"
 import loginImage from "../../assets/gym.jpg"
 import Modul from '../Modul/Modul'
 import { useNavigate } from 'react-router-dom'
-import axios from "axios"
 import ForgetPassword from '../ForgetPassword/ForgetPassword'
-import { toast, ToastContainer } from "react-toastify"
 
 const Login = () => {
     // gym-mnagment
@@ -28,41 +26,22 @@ const Login = () => {
         setForgotPssword(true)
     }
 
-    const handleLogin = async () => {
-        await axios.post("http://localhost:4000/auth/login", loginField, { withCredencials: true }).then((response) => {
-            localStorage.setItem("gymName", response.data.gym.gymName)
-            localStorage.setItem("isLogin", true)
-            localStorage.setItem("token", response.data.token)
-            navigate("/dashboard")
-
-        }).catch((err) => {
-            const erroeMessage = err.response.data.error
-            toast.error(erroeMessage)
-        })
-
+    const handleLogin = () => {
+        sessionStorage.setItem("isLogin", true);
+        navigate("/dashboard")
     }
     const handleSubmit = (event) => {
         event.preventDefault();
     }
     const handleOnChange = (event, name) => {
         setLoginField({ ...loginField, [name]: event.target.value })
+        console.log(loginField)
     }
     useEffect(() => {
         if (!signuplogin) {
             setSignupLogin("Enter Your Email")
         }
     })
-
-    const handleRegister = async () => {
-        await axios.post("http://localhost:4000/auth/register", loginField).then((response) => {
-            const successMessage = response.data.message;
-            toast.success(successMessage)
-
-        }).catch((err) => {
-            const errorMessage = err.response.data.error
-            toast.error(errorMessage)
-        })
-    }
 
     return (
         <>
@@ -75,7 +54,7 @@ const Login = () => {
                     <form onSubmit={handleSubmit} className='forms'>
                         <h1>{state}</h1>
                         {state === "sign Up" ? <div className='loginLabel'>
-                            <input value={loginField.email} onChange={(event) => handleOnChange(event, "email")} type="email" id='email' placeholder='Enter Your Email' />
+                            <input value={loginField.userName} onChange={(event) => handleOnChange(event, "email")} type="email" id='username' placeholder='Enter Your Email' />
                         </div> : <></>}
 
                         <div className='loginLabel'>
@@ -83,12 +62,11 @@ const Login = () => {
                         </div>
 
                         <div className='loginLabel'>
-                            <input value={loginField.password} onChange={(event) => handleOnChange(event, "password")} type="password" id='password' placeholder='Enter Your Password' />
+                            <input value={loginField.password} onChange={(event) => handleOnChange(event, "password")} type="text" id='password' placeholder='Enter Your Password' />
                         </div>
 
                         <div className="loginbutton">
-                            {state === "sign Up" ? <button onClick={() => { handleRegister() }}>Register</button> : <button onClick={() => { handleLogin() }}>Continue</button>
-                            }
+                            <button onClick={() => { handleLogin() }}>Continue</button>
                         </div>
 
                         {state === "sign Up" ? <p >Aleready have an account? <span onClick={() => setState("login")}>login here</span></p>
@@ -101,8 +79,6 @@ const Login = () => {
                 </div>
 
                 {forgotPassword && <Modul header={"Forgot Password"} closeIcon={closeIcon} content={<ForgetPassword />} />}
-                <ToastContainer />
-                <ToastContainer successMessage:successMessage />
             </div>
         </>
     )

@@ -1,0 +1,28 @@
+.cards img {
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+
+}
+
+
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    justify-content: center;
+    border-radius: 10px;
+    width: 260px;
+    height: 200px;
+    cursor: pointer;
+}
+
+.cards p {
+    color: black;
+}
+
+.cards:hover {
+    background: linear-gradient(260deg, rgb(136, 211, 234), rgb(83, 64, 247));
+}

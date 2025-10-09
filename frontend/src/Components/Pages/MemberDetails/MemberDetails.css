@@ -1,0 +1,77 @@
+.leftpanel img {
+    width: 300px;
+    height: 400px;
+}
+
+.detailsup button {
+    background: linear-gradient(260deg, rgb(136, 211, 234), rgb(83, 64, 247));
+    font-size: 15px;
+    margin: 20px;
+    border-radius: 30px;
+    border: 1px solid white;
+    color: rgb(255, 254, 254);
+    padding: 7px 25px;
+    cursor: pointer;
+}
+
+.detailsmain {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 40px;
+    margin-left: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.rightpanel {
+    margin-top: 100px;
+}
+
+.rightpanel button {
+    font-size: 15px;
+    border-radius: 10px;
+    margin: 10px;
+    border: 1px solid white;
+    background: linear-gradient(260deg, rgb(136, 211, 234), rgb(83, 64, 247));
+    color: rgb(255, 254, 254);
+    padding: 10px 50px;
+    cursor: pointer;
+}
+
+.activated {
+    background: linear-gradient(260deg, rgb(70, 136, 156), rgb(29, 16, 149));
+    color: black;
+}
+
+.renew {
+    width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(85, 84, 84);
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.renew select {
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgb(153, 151, 151);
+    padding-left: 20px;
+
+}
+
+.renew button {
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+    background: linear-gradient(260deg, rgb(136, 211, 234), rgb(83, 64, 247));
+    color: rgb(255, 254, 254);
+    padding: 10px 50px;
+    cursor: pointer;
+    margin-left: 30px;
+}
